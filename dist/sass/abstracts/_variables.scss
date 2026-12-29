@@ -1,0 +1,52 @@
+// -----------------------------------------------------------------------------
+// This file contains all application-wide Sass variables.
+// -----------------------------------------------------------------------------
+
+/// Container's maximum width
+/// @type Length
+$max-width: 1180px !default;
+
+
+
+
+
+/// Breakpoints map
+/// @prop {String} keys - Keys are identifiers mapped to a given length
+/// @prop {Map} values - Values are actual breakpoints expressed in pixels
+$breakpoints: (
+  'small': 320px,
+  'medium': 768px,
+  'large': 1024px,
+) !default;
+
+$bp-tablet: 768px;
+$bp-tablet-horizontal: 1024px;
+$bp-desktop: 1200px;
+$bp-desktop-xl: 1440px;
+
+
+
+
+/// Relative or absolute URL where all assets are served from
+/// @type String
+/// @example scss - When using a CDN
+///   $base-url: 'https://cdn.example.com/assets/';
+$base-url: '/assets/' !default;
+
+
+/// Variables for the page 
+/// colours
+
+$blue: #666CA3;
+$black: #13183F;
+$grey: #83869A;
+$pink: #F74780;
+$light-pink: #FFA7C3;
+$white: #FCFCFF;
+$linear-gradient1: linear-gradient(to bottom, #FF6F48, #F02AA6);
+$linear-gradient2: linear-gradient(to bottom, #4851FF, #F02AA6);
+$orange: #FF6F48;
+
+/// fonts
+
+$primary-font: 'Plus Jakarta Sans', sans-serif;

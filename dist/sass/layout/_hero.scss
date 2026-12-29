@@ -1,0 +1,102 @@
+.hero {
+    margin-bottom: 40px;
+    @include breakpoint(desktop) { 
+        margin-bottom: 50px;
+    }
+    & .container {
+        @include breakpoint(tablet) {
+        display: flex;
+        padding-bottom: 80px;
+        justify-content: space-between;
+        }
+    }
+    & .hero_content {
+        @include breakpoint(tablet) {
+            width: 50%;
+        }
+        @include breakpoint(tablethorizontal) {
+            width: 40%;
+        }
+        @include breakpoint(desktop) {
+            max-width: 450px;
+        }
+    }
+    & .hero-title {
+        margin-bottom: 26px;
+        font-size: 40px;
+        font-weight: extra-bold;
+        line-height: 51px;
+    }
+    & .hero-subtitle {
+        margin-bottom: 26px;
+        color: $grey;
+        line-height: 26px;
+    }
+    & .btn2 {
+        margin-bottom: 40px;
+    }
+    & .hero_img {
+        text-align: center;
+        width: 80%;
+        margin-left: 10%;
+        position: relative;
+        @include breakpoint(tablet) {
+            width: 50%;
+            margin: 0;
+        }
+        & img.image-mobile {
+        @include breakpoint(tablet) {
+            display: none;
+        }
+        }
+    }  
+    & .hero__number-1,
+    & .hero__number-2 {
+        display: inline-block;
+        width: max-content;
+        background-color: $white;
+        color: $black;
+        padding: 5px;
+        gap: 10px;
+        text-align: left;
+        position: absolute;
+        border-radius: 1rem;
+        box-shadow: 0 5px 10px #ccc;
+        span {
+            display: block;
+        }
+    }
+    & .hero__number-title {
+        color: $grey;
+        font-size: 14px;
+    }
+    & .hero__number-number {
+        font-weight: 800;
+        font-size: 32px;
+    }
+    & .hero__number-1{
+        padding: 16px 45px 16px 20px;
+        top: 0;
+        right: 0;
+        position: absolute;
+    }
+    & .hero__number-2 {
+        padding: 16px 20px 16px 20px;
+        bottom: 0;
+        left: 0;
+        position: absolute;
+        @include breakpoint(tablet) {
+            bottom: -40px;
+            left: 34px;
+        }
+        @include breakpoint(tablethorizontal) {
+            bottom: 60px;
+            left: 80px;
+        }
+        @include breakpoint(desktop) {
+            bottom: -60px;
+            left: 210px;
+        }
+    }
+   
+}

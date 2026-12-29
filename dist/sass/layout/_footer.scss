@@ -1,0 +1,22 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the footer of the site/application.
+// -----------------------------------------------------------------------------
+@import '../abstracts/mixins';
+@import '../abstracts/variables';
+
+footer.footer_principal {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background: $black;
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    ul {
+        @include reset-list();
+        & .btn3 {
+            @include btn3();
+        }
+    }
+}

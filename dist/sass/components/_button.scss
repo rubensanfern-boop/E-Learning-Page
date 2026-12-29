@@ -1,0 +1,16 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the button component.
+// -----------------------------------------------------------------------------
+@import '../abstracts/mixins';
+.btn {
+    @include button();
+}
+
+.btn2 {
+    @include btn2();
+    margin-top: 16px;
+}
+
+.btn-link {
+    @include btn-link();
+}

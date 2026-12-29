@@ -1,0 +1,122 @@
+// -----------------------------------------------------------------------------
+// This file contains all application-wide Sass mixins.
+// -----------------------------------------------------------------------------
+
+/// Event wrapper
+/// @author Harry Roberts
+/// @param {Bool} $self [false] - Whether or not to include current selector
+/// @link https://twitter.com/csswizardry/status/478938530342006784 Original tweet from Harry Roberts
+@mixin on-event($self: false) {
+  @if $self {
+    &,
+    &:hover,
+    &:active,
+    &:focus,
+    &:focus-within {
+      @content;
+    }
+  } @else {
+    &:hover,
+    &:active,
+    &:focus,
+    &:focus-within {
+      @content;
+    }
+  }
+}
+
+/// Make a context based selector a little more friendly
+/// @author Kitty Giraudel
+/// @param {String} $context
+@mixin when-inside($context) {
+  #{$context} & {
+    @content;
+  }
+}
+/// mixins for breakpoints
+@mixin breakpoint($bp) {
+  @if $bp == tablet {
+    @media (min-width: $bp-tablet) {
+      @content;
+    }
+  }
+
+  @if $bp == tablethorizontal {
+    @media (min-width: $bp-tablet-horizontal) {
+      @content;
+    }
+  }
+
+  @if $bp == desktop {
+    @media (min-width: $bp-desktop) {
+      @content;
+    }
+  }
+
+  @if $bp == desktopxl {
+    @media (min-width: $bp-desktop-xl) {
+      @content;
+    }
+  }
+}
+/// other mixins for common patterns
+@mixin reset-list() {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@mixin button($bg-color: $black, $color: $white) {
+  display: inline-block;
+  padding: 16px 24px;
+  color: $color;
+  background-color: $bg-color;
+  text-decoration: none;
+  border-radius: 28px;
+  font-weight: bold;
+  &:hover {
+    background-color: #666CA3;
+  }
+}
+
+@mixin btn2($init-color: $black, $end-color: $white, $color: $white) {
+  display: inline-block;
+  padding: 16px 24px;
+  color: $color;
+  background: $linear-gradient1;
+  text-decoration: none;
+  border-radius: 28px;
+  font-weight: bold;
+  &:hover {
+    background: linear-gradient(to bottom, #FF6F48, #F02AA6, #FFFFFF);
+    color: black;
+    border: 2px solid $pink;
+  } 
+}
+
+@mixin btn-link($bg-color: $black) {
+  color: $pink;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 18px;
+  &:hover {
+    background-color: $bg-color;
+    color: $white;
+    border-radius: 28px;
+    border: 2px solid $pink;
+  }
+}
+
+@mixin btn3($bg-color: $black, $color: $white) {
+  display: inline-block;
+  padding: 16px 24px;
+  color: $color;
+  background: $linear-gradient2;
+  text-decoration: none;
+  border-radius: 28px;
+  font-weight: bold;
+  &:hover {
+    background: linear-gradient(to bottom, #FF6F48, #F02AA6, #FFFFFF);
+    color: black;
+  }
+}
